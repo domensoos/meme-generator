@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Meme Generator</title>
+</head>
+<body>
+    <p style="background:#1d63ed; color:white; padding:8px;">
+        🐳 Teče v Docker kontejnerju: {{ kontejner }}
+    </p>
+
+    <h1>Meme Generator</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        <p><label>Slika: <input type="file" name="slika" accept="image/*" required></label></p>
+        <p><label>Zgornji tekst: <input type="text" name="zgoraj"></label></p>
+        <p><label>Spodnji tekst: <input type="text" name="spodaj"></label></p>
+        <button type="submit">Ustvari meme</button>
+    </form>
+</body>
+</html>
